@@ -11,8 +11,10 @@ def clasificar(imagen):
 
 demo = gr.Interface(
     fn=clasificar,
-    inputs=gr.Image(type="pil"),
-    outputs=gr.Label(num_top_classes=3),
+    inputs=gr.Image(type="pil", label="Tu foto"),
+    outputs=gr.Label(num_top_classes=3, label="Lo que ve el modelo"),
+    title="¿Qué hay en la foto?",
+    description="Clasifica tu imagen con el modelo google/mobilenet_v2_1.0_224.",
 )
 
 demo.launch()
