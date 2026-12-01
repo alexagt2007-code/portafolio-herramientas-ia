@@ -16,3 +16,4 @@ Soy estudiante de Ingeniería en Inteligencia Artificial. Me interesa el aprendi
 [Repositorio del equipo 67](https://github.com/mnolotajo/1050--equipo67---proyecto-)
 
 Cuenta de GitHub: @alexagt2007-code
+- [Mi primera app con Gradio y Copilot (Práctica 7)](practica-7/app.py)
